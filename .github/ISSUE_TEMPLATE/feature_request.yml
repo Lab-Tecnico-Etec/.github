@@ -1,0 +1,37 @@
+name: "Solicitação de melhoria"
+description: "Proponha uma funcionalidade ou melhoria."
+title: "[FEATURE] "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou necessidade
+      description: Que necessidade esta proposta resolve?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solução proposta
+      description: Descreva como deveria funcionar.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impacto e público beneficiado
+      description: Quem será beneficiado? Há impacto em acessibilidade, segurança ou desempenho?
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Verificações
+      options:
+        - label: Verifiquei se a proposta já existe.
+          required: true
+        - label: A proposta respeita o escopo e os objetivos do projeto.
+          required: true
