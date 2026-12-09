@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentação e catálogo do Lab Técnico ETEC
+    url: https://github.com/Lab-Tecnico-Etec/lab-central
+    about: Consulte a documentação e o escopo antes de abrir uma solicitação.
