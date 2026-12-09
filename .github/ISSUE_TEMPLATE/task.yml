@@ -1,7 +1,6 @@
 name: "Tarefa técnica"
 description: "Registre uma atividade de implementação, pesquisa ou documentação."
 title: "[TASK] "
-labels: ["task", "triage"]
 body:
   - type: textarea
     id: objective
