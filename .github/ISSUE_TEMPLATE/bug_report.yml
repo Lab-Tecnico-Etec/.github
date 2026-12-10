@@ -1,0 +1,55 @@
+name: "Bug / erro"
+description: "Relate um comportamento incorreto ou uma falha."
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Antes de enviar, verifique se já existe uma issue sobre o mesmo problema. Não inclua senhas, tokens ou dados pessoais."
+  - type: input
+    id: summary
+    attributes:
+      label: Resumo
+      description: O que está acontecendo?
+      placeholder: Descreva o erro em uma frase.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Como reproduzir
+      description: Liste os passos para reproduzir o problema.
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Comportamento atual
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Ambiente
+      description: Sistema operacional, navegador, versão ou dispositivo.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidências
+      description: Logs ou capturas sem credenciais nem dados pessoais.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Verificações
+      options:
+        - label: Pesquisei issues existentes.
+          required: true
+        - label: Removi informações sensíveis das evidências.
+          required: true

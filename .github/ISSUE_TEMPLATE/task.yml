@@ -1,0 +1,42 @@
+name: "Tarefa técnica"
+description: "Registre uma atividade de implementação, pesquisa ou documentação."
+title: "[TASK] "
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo
+      description: Qual resultado precisa ser entregue?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Escopo e etapas
+      description: Liste as atividades e limites da tarefa.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de conclusão
+      description: Como saberemos que a tarefa foi concluída?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Frontend
+        - Backend / API
+        - Banco de dados
+        - Design / UX
+        - Documentação
+        - Infraestrutura / CI
+        - Pesquisa
+        - Outra
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependências e riscos
